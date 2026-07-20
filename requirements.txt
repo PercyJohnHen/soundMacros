@@ -1,0 +1,6 @@
+numpy
+scipy
+sounddevice
+keyboard
+pystray
+Pillow
